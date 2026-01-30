@@ -1,0 +1,52 @@
+.
+|-- server
+|   |-- db
+|   |   |-- config.js
+|   |   |-- migrate.js
+|   |   |-- schema.sql
+|   |   `-- seed.js
+|   |-- epg
+|   |   `-- fetcher.js
+|   |-- routes
+|   |   |-- channels.js
+|   |   |-- programs.js
+|   |   |-- schedule.js
+|   |   `-- search.js
+|   `-- index.js
+|-- src
+|   |-- components
+|   |   |-- Filters.css
+|   |   |-- Filters.jsx
+|   |   |-- Header.css
+|   |   |-- Header.jsx
+|   |   |-- ProgramCard.css
+|   |   |-- ProgramCard.jsx
+|   |   |-- ProgramModal.css
+|   |   |-- ProgramModal.jsx
+|   |   |-- Results.css
+|   |   |-- Results.jsx
+|   |   |-- SearchBar.css
+|   |   `-- SearchBar.jsx
+|   |-- App.css
+|   |-- App.jsx
+|   |-- api.js
+|   |-- index.css
+|   `-- main.jsx
+|-- API_EXAMPLES.md
+|-- CONTRIBUTING.md
+|-- Dockerfile
+|-- FEATURES.md
+|-- LICENSE
+|-- PROJECT_SUMMARY.md
+|-- QUICKSTART.md
+|-- README.md
+|-- STRUCTURE.txt
+|-- docker-compose.yml
+|-- index.html
+|-- package-lock.json
+|-- package.json
+|-- setup.sh
+|-- test-setup.js
+`-- vite.config.js
+
+7 directories, 43 files
